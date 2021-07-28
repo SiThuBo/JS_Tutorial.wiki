@@ -1,11 +1,11 @@
 # Role And Permission
 
-## Company
+## User
 
-| Company | Owner | Admin | General | General which has permission | Remark |
-|---------|-------|-------|---------|------------------------------|--------|
-| Detail  | O     | O     | O       | X                            |        |
-| Edit    | O     | O     | X       | X                            |        |
+| User   | Admin | General | Remark |
+|--------|-------|---------|--------|
+| Detail | O     | O       |        |
+| Edit   | O     | X       |        |
 
 **Markdown Tables Generator**
 
