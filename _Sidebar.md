@@ -13,4 +13,3 @@
 - [PHP](https://github.com/jupeter/clean-code-php)
 - [JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
 - [Laravel](https://github.com/alexeymezenin/laravel-best-practices)
-- [SCM Styling Guide](https://github.com/datorainc/lpcustomize_manage/wiki/SCM-Code-Style-Guide)
