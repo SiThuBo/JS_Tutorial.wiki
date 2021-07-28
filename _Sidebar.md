@@ -1,3 +1,4 @@
 [HOME](https://github.com/SiThuBo/JS_Tutorial/wiki) 
 
-**Document (資料)**
+**Code Style Guide (コーディング標準)**
+- [JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
