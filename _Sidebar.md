@@ -6,6 +6,7 @@
 - [phpfmt](https://marketplace.visualstudio.com/items?itemName=kokororin.vscode-phpfmt)
 - [laravel-blade](https://marketplace.visualstudio.com/items?itemName=onecentlin.laravel-blade)
 
+---
 
 **Code Style Guide (コーディング標準)**
 
@@ -14,6 +15,7 @@
 - [JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
 - [Laravel](https://github.com/alexeymezenin/laravel-best-practices)
 
+---
 
 **Loader**
 - [loader](https://github.com/SiThuBo/JS_Tutorial/wiki/loader)
