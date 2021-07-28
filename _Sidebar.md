@@ -1,7 +1,7 @@
 [HOME](https://github.com/SiThuBo/JS_Tutorial/wiki) 
 
 **DOCS**
-[rails 6](https://guides.rubyonrails.org/v6.0/)
+- [rails 6](https://guides.rubyonrails.org/v6.0/)
 
 **Development**
 
