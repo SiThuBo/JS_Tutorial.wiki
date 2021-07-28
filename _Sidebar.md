@@ -1,5 +1,10 @@
 [HOME](https://github.com/SiThuBo/JS_Tutorial/wiki) 
 
+**Development**
+
+- [VS Code Extensions](https://github.com/datorainc/lpcustomize_manage/wiki/Visual-Studio-Code-Extension)
+
+
 **Code Style Guide (コーディング標準)**
 
 - [CSS](https://css-tricks.com/bem-101)
