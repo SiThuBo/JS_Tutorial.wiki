@@ -15,6 +15,7 @@
 - [JavaScript](https://github.com/ryanmcdermott/clean-code-javascript)
 - [Laravel](https://github.com/alexeymezenin/laravel-best-practices)
 - [Ruby](https://github.com/uohzxela/clean-code-ruby)
+- [Rails](https://github.com/flyerhzm/rails_best_practices)
 
 ---
 
